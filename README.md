@@ -1,2 +1,0 @@
-# alexiacob.github.io
-Mysite
